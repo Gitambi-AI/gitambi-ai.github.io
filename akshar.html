@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ne" data-lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gitambi Akshar · Nepali OCR · Gitambi AI</title>
+<meta name="description" content="Gitambi Akshar reads printed Nepali from images and scans. Measured on fonts and sentences it never trained on, clean and scan-like.">
+<link rel="canonical" href="https://gitambi-ai.github.io/akshar.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gitambi AI">
+<meta property="og:title" content="Gitambi Akshar · Nepali OCR · Gitambi AI">
+<meta property="og:description" content="Gitambi Akshar reads printed Nepali from images and scans. Measured on fonts and sentences it never trained on, clean and scan-like.">
+<meta property="og:url" content="https://gitambi-ai.github.io/akshar.html">
+<meta property="og:image" content="https://gitambi-ai.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FBFAF7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101219" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="site.css">
+<script src="boot.js"></script>
+</head>
+<body>
+<a class="skip" href="#main"><span class="l-ne">मुख्य सामग्रीमा जानुहोस्</span><span class="l-en">Skip to content</span></a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="./" aria-label="Gitambi AI">
+      <img class="mark-light" src="assets/mark-light.svg" alt="" width="38" height="32"><img class="mark-dark" src="assets/mark-dark.svg" alt="" width="38" height="32">
+      <span class="word"><b>Gitambi</b> AI</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <div class="menu" data-active>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-products"><span class="l-ne">Model हरू</span><span class="l-en">Models</span> <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="menu-list" id="menu-products">
+          <a href="shruti.html"><b>Shruti</b><span><span class="l-ne">बोली → पाठ</span><span class="l-en">Speech → text</span></span></a>
+          <a href="swar.html"><b>Swar</b><span><span class="l-ne">पाठ → आवाज</span><span class="l-en">Text → speech</span></span></a>
+          <a href="akshar.html" aria-current="page"><b>Akshar</b><span><span class="l-ne">तस्बिर → पाठ</span><span class="l-en">Image → text</span></span></a>
+          <a href="bodh.html"><b>Bodh</b><span><span class="l-ne">नेपाली कुराकानी</span><span class="l-en">Nepali chat</span></span></a>
+        </div>
+      </div>
+      <a class="nav-link" href="solutions.html"><span class="l-ne">प्रयोग</span><span class="l-en">Solutions</span></a>
+      <a class="nav-link" href="research.html"><span class="l-ne">अनुसन्धान</span><span class="l-en">Research</span></a>
+      <a class="nav-link" href="api.html"><span class="l-ne">Developer</span><span class="l-en">Developers</span></a>
+      <div class="menu">
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-company"><span class="l-ne">संस्था</span><span class="l-en">Company</span> <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="menu-list" id="menu-company">
+          <a href="about.html"><span class="l-ne">हाम्रो बारे</span><span class="l-en">About</span></a>
+          <a href="responsible-ai.html"><span class="l-ne">जिम्मेवार AI</span><span class="l-en">Responsible AI</span></a>
+          <a href="roadmap.html"><span class="l-ne">योजना</span><span class="l-en">Roadmap</span></a>
+          <a href="changelog.html"><span class="l-ne">परिवर्तन सूची</span><span class="l-en">Changelog</span></a>
+          <a href="contact.html"><span class="l-ne">सम्पर्क</span><span class="l-en">Contact</span></a>
+        </div>
+      </div>
+    </nav>
+    <div class="tools">
+      <a class="btn primary small nav-cta" href="./#try"><span class="l-ne">चलाएर हेर्नुहोस्</span><span class="l-en">Try it</span></a>
+      <button class="pill-btn" id="lang" type="button" aria-label="Change language / भाषा फेर्नुहोस्">
+        <span class="l-ne" lang="en">English</span><span class="l-en" lang="ne">नेपाली</span>
+      </button>
+      <button class="icon-btn" id="theme" type="button" aria-label="Light or dark / उज्यालो वा अँध्यारो">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="icon-btn burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main" data-page="akshar">
+<section class="page-hero wrap">
+  <p class="eyebrow">Gitambi Akshar · गीताम्बी अक्षर</p>
+  <h1><span class="l-ne">छापिएको नेपाली, सम्पादन गर्न मिल्ने पाठमा</span><span class="l-en">Printed Nepali, as editable text</span></h1>
+  <p class="lead"><span class="l-ne">अक्षरले तस्बिर वा scan मा छापिएको नेपाली पढेर पाठमा बदल्छ, ताकि कागजात खोज्न, copy गर्न र सम्पादन गर्न मिलोस्।</span><span class="l-en">Akshar ("letter") reads printed Nepali in images and scans and turns it into text you can search, copy and edit.</span></p>
+  <div class="actions">
+    <a class="btn primary" href="./#try"><span class="l-ne">तस्बिर पढाएर हेर्नुहोस्</span><span class="l-en">Try an image</span></a>
+    <a class="btn" href="api.html#ocr">API</a>
+  </div>
+  <p class="fine"><span class="l-ne">अहिले प्रयोगमा:</span><span class="l-en">In use now:</span> <code data-family-inuse="akshar">…</code></p>
+</section>
+
+<section class="wrap">
+  <div class="grid-3 features">
+    <div class="card"><h3><span class="l-ne">पूरा पाना</span><span class="l-en">Whole pages</span></h3><p class="muted"><span class="l-ne">PNG, JPEG, WebP, TIFF वा BMP; API मा बढीमा 10 MB।</span><span class="l-en">PNG, JPEG, WebP, TIFF or BMP; up to 10 MB through the API.</span></p></div>
+    <div class="card"><h3><span class="l-ne">प्रयोग गर्न तयार पाठ</span><span class="l-en">Text ready to use</span></h3><p class="muted"><span class="l-ne">एकरूप Unicode, र | लाई सही पूर्णविराम (।) मा।</span><span class="l-en">Consistent Unicode, with stray | turned into a proper danda (।).</span></p></div>
+    <div class="card"><h3><span class="l-ne">CPU मै चल्छ</span><span class="l-en">Runs on the CPU</span></h3><p class="muted"><span class="l-ne">अरू model तालिममा व्यस्त हुँदा पनि उपलब्ध।</span><span class="l-en">Available even while other models are busy training.</span></p></div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="r-h">
+  <p class="kicker"><span class="l-ne">नापिएको नतिजा</span><span class="l-en">Measured results</span></p>
+  <h2 id="r-h"><span class="l-ne">अर्को खुला OCR सँग तुलना</span><span class="l-en">Against another open OCR</span></h2>
+  <p class="sub"><span class="l-ne">CER: सय अक्षरमा कति गलत। जति कम, उति राम्रो। Test का font र वाक्य तालिममा कहिल्यै प्रयोग भएका छैनन्।</span><span class="l-en">CER: wrong characters per hundred; lower is better. Test fonts and sentences were never used in training.</span></p>
+  <div data-compare="akshar"></div>
+</section>
+
+<section class="wrap" aria-labelledby="m-h">
+  <h2 id="m-h"><span class="l-ne">Akshar model हरू</span><span class="l-en">Akshar models</span></h2>
+  <p class="muted"><span class="l-ne">आधारभन्दा खराब नापिएको model प्रयोगमा राखिँदैन, तर त्यसको नतिजा पनि यहाँ देखाइन्छ।</span><span class="l-en">A model that measures worse than its base is not used, but its results are shown here too.</span></p>
+  <div class="grid-2" data-family-models="akshar"></div>
+  <p class="fine data-stamp"></p>
+</section>
+
+<section class="wrap split-even">
+  <div>
+    <h2><span class="l-ne">कसरी नापिन्छ</span><span class="l-en">How it is measured</span></h2>
+    <p class="muted"><span class="l-ne">तालिममा नपरेका नेपाली वाक्य, तालिममा नपरेका तीन font मा छापेर पढाइन्छ: एक पटक सफा, र एक पटक scan जस्तै धमिलो, बाङ्गो र कम resolution बनाएर।</span><span class="l-en">Nepali sentences kept out of training are printed in three fonts also kept out of training and read back: once clean, and once roughened like a scan (blur, tilt, low resolution).</span></p>
+  </div>
+  <div>
+    <h2><span class="l-ne">सीमा</span><span class="l-en">Limits</span></h2>
+    <ul class="plain">
+      <li><span class="l-ne">हातले लेखेको पाठ राम्ररी पढिँदैन।</span><span class="l-en">Handwriting is not read well.</span></li>
+      <li><span class="l-ne">वास्तविक scan, मोबाइलको फोटो र पुराना छापामा शुद्धता अझै नापिएको छैन।</span><span class="l-en">Real scans, phone photos and old print are not measured yet.</span></li>
+      <li><span class="l-ne">तालिका, स्तम्भ र चित्र भएका जटिल पानामा पढ्ने क्रम बिग्रन सक्छ।</span><span class="l-en">Tables, columns and pictures can scramble the reading order.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="api-h">
+  <div class="split">
+    <div>
+      <h2 id="api-h"><span class="l-ne">API बाट प्रयोग</span><span class="l-en">Use it from the API</span></h2>
+      <a class="btn" href="api.html#ocr"><span class="l-ne">पूरा विवरण</span><span class="l-en">Full reference</span></a>
+    </div>
+    <pre class="code"><code>curl https://API_HOST/v1/ocr \
+  -H "Authorization: Bearer gtm_..." \
+  -F file=@page.png</code></pre>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2><span class="l-ne">अब के आउँदैछ</span><span class="l-en">What comes next</span></h2>
+  <ul class="next">
+    <li><b><span class="l-ne">वास्तविक scan को test</span><span class="l-en">A real-scan test set</span></b><span class="l-ne">मानिसले जाँचेका वास्तविक scan र फोटोमा नापजोख।</span><span class="l-en">Measurement on real scans and photos checked by people.</span></li>
+    <li><b><span class="l-ne">Gitambi को तालिम</span><span class="l-en">Gitambi training</span></b><span class="l-ne">आधारभन्दा राम्रो नापिए मात्र प्रयोगमा आउने नयाँ संस्करण।</span><span class="l-en">New versions that go into use only if they measure better than the base.</span></li>
+    <li><b><span class="l-ne">हातको लेखाइ</span><span class="l-en">Handwriting</span></b><span class="l-ne">अनुमतिसहित संकलित हस्तलिखित नमुनामा।</span><span class="l-en">From handwriting samples collected with consent.</span></li>
+  </ul>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="./" aria-label="Gitambi AI">
+        <img class="mark-light" src="assets/mark-light.svg" alt="" width="32" height="27"><img class="mark-dark" src="assets/mark-dark.svg" alt="" width="32" height="27">
+        <span class="word"><b>Gitambi</b> AI</span>
+      </a>
+      <p><span class="l-ne">नेपाली भाषाका लागि बोली, आवाज, अक्षर र भाषाका AI model।</span><span class="l-en">Speech, voice, reading and language models for Nepali.</span></p>
+      <p><a class="contact" hidden></a></p>
+    </div>
+    <nav aria-label="Models"><h2><span class="l-ne">Model हरू</span><span class="l-en">Models</span></h2><ul>
+        <li><a href="shruti.html">Shruti · <span class="l-ne">बोली → पाठ</span><span class="l-en">Speech → text</span></a></li>
+        <li><a href="swar.html">Swar · <span class="l-ne">पाठ → आवाज</span><span class="l-en">Text → speech</span></a></li>
+        <li><a href="akshar.html">Akshar · <span class="l-ne">तस्बिर → पाठ</span><span class="l-en">Image → text</span></a></li>
+        <li><a href="bodh.html">Bodh · <span class="l-ne">नेपाली कुराकानी</span><span class="l-en">Nepali chat</span></a></li>
+      </ul></nav>
+    <nav aria-label="Developers"><h2><span class="l-ne">Developer</span><span class="l-en">Developers</span></h2><ul>
+        <li><a href="api.html">API</a></li>
+        <li><a href="./#try"><span class="l-ne">Demo</span><span class="l-en">Demo</span></a></li>
+        <li><a href="research.html"><span class="l-ne">नतिजा र विधि</span><span class="l-en">Results and methods</span></a></li>
+      </ul></nav>
+    <nav aria-label="Company"><h2><span class="l-ne">संस्था</span><span class="l-en">Company</span></h2><ul>
+        <li><a href="about.html"><span class="l-ne">हाम्रो बारे</span><span class="l-en">About</span></a></li>
+        <li><a href="responsible-ai.html"><span class="l-ne">जिम्मेवार AI</span><span class="l-en">Responsible AI</span></a></li>
+        <li><a href="roadmap.html"><span class="l-ne">योजना</span><span class="l-en">Roadmap</span></a></li>
+        <li><a href="changelog.html"><span class="l-ne">परिवर्तन सूची</span><span class="l-en">Changelog</span></a></li>
+        <li><a href="contact.html"><span class="l-ne">सम्पर्क</span><span class="l-en">Contact</span></a></li>
+      </ul></nav>
+    <nav aria-label="Legal"><h2><span class="l-ne">कानुनी</span><span class="l-en">Legal</span></h2><ul>
+        <li><a href="privacy.html"><span class="l-ne">गोपनीयता</span><span class="l-en">Privacy</span></a></li>
+        <li><a href="terms.html"><span class="l-ne">प्रयोगका सर्त</span><span class="l-en">Terms of use</span></a></li>
+        <li><a href="credits.html"><span class="l-ne">श्रेय र licence</span><span class="l-en">Credits and licences</span></a></li>
+      </ul></nav>
+  </div>
+  <div class="wrap foot-base">
+    <span>© <span id="year">2026</span> Gitambi AI Labs</span>
+    <span><span class="l-ne">हरेक संख्या वास्तविक नापजोखबाट।</span><span class="l-en">Every number comes from a measured run.</span></span>
+  </div>
+</footer>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="data.js"></script>
+</body>
+</html>

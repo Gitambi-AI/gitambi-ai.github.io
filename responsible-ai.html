@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ne" data-lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Responsible AI · Gitambi AI</title>
+<meta name="description" content="How Gitambi AI handles data rights, consent, voices, privacy and honesty about what its Nepali models can and cannot do.">
+<link rel="canonical" href="https://gitambi-ai.github.io/responsible-ai.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gitambi AI">
+<meta property="og:title" content="Responsible AI · Gitambi AI">
+<meta property="og:description" content="How Gitambi AI handles data rights, consent, voices, privacy and honesty about what its Nepali models can and cannot do.">
+<meta property="og:url" content="https://gitambi-ai.github.io/responsible-ai.html">
+<meta property="og:image" content="https://gitambi-ai.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FBFAF7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101219" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="site.css">
+<script src="boot.js"></script>
+</head>
+<body>
+<a class="skip" href="#main"><span class="l-ne">मुख्य सामग्रीमा जानुहोस्</span><span class="l-en">Skip to content</span></a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="./" aria-label="Gitambi AI">
+      <img class="mark-light" src="assets/mark-light.svg" alt="" width="38" height="32"><img class="mark-dark" src="assets/mark-dark.svg" alt="" width="38" height="32">
+      <span class="word"><b>Gitambi</b> AI</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <div class="menu">
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-products"><span class="l-ne">Model हरू</span><span class="l-en">Models</span> <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="menu-list" id="menu-products">
+          <a href="shruti.html"><b>Shruti</b><span><span class="l-ne">बोली → पाठ</span><span class="l-en">Speech → text</span></span></a>
+          <a href="swar.html"><b>Swar</b><span><span class="l-ne">पाठ → आवाज</span><span class="l-en">Text → speech</span></span></a>
+          <a href="akshar.html"><b>Akshar</b><span><span class="l-ne">तस्बिर → पाठ</span><span class="l-en">Image → text</span></span></a>
+          <a href="bodh.html"><b>Bodh</b><span><span class="l-ne">नेपाली कुराकानी</span><span class="l-en">Nepali chat</span></span></a>
+        </div>
+      </div>
+      <a class="nav-link" href="solutions.html"><span class="l-ne">प्रयोग</span><span class="l-en">Solutions</span></a>
+      <a class="nav-link" href="research.html"><span class="l-ne">अनुसन्धान</span><span class="l-en">Research</span></a>
+      <a class="nav-link" href="api.html"><span class="l-ne">Developer</span><span class="l-en">Developers</span></a>
+      <div class="menu" data-active>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-company"><span class="l-ne">संस्था</span><span class="l-en">Company</span> <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="menu-list" id="menu-company">
+          <a href="about.html"><span class="l-ne">हाम्रो बारे</span><span class="l-en">About</span></a>
+          <a href="responsible-ai.html" aria-current="page"><span class="l-ne">जिम्मेवार AI</span><span class="l-en">Responsible AI</span></a>
+          <a href="roadmap.html"><span class="l-ne">योजना</span><span class="l-en">Roadmap</span></a>
+          <a href="changelog.html"><span class="l-ne">परिवर्तन सूची</span><span class="l-en">Changelog</span></a>
+          <a href="contact.html"><span class="l-ne">सम्पर्क</span><span class="l-en">Contact</span></a>
+        </div>
+      </div>
+    </nav>
+    <div class="tools">
+      <a class="btn primary small nav-cta" href="./#try"><span class="l-ne">चलाएर हेर्नुहोस्</span><span class="l-en">Try it</span></a>
+      <button class="pill-btn" id="lang" type="button" aria-label="Change language / भाषा फेर्नुहोस्">
+        <span class="l-ne" lang="en">English</span><span class="l-en" lang="ne">नेपाली</span>
+      </button>
+      <button class="icon-btn" id="theme" type="button" aria-label="Light or dark / उज्यालो वा अँध्यारो">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="icon-btn burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main" data-page="responsible-ai">
+<section class="page-hero wrap">
+  <p class="eyebrow"><span class="l-ne">जिम्मेवार AI</span><span class="l-en">Responsible AI</span></p>
+  <h1><span class="l-ne">भाषा समुदायको हो। हामी त्यसलाई सम्मान गर्छौं।</span><span class="l-en">A language belongs to its people. We treat it that way.</span></h1>
+  <p class="lead"><span class="l-ne">नेपाली बोल्ने मानिसका आवाज र लेखाइबाट यी model बन्छन्। त्यसैले कुन data प्रयोग गर्ने, कसरी नाप्ने र के दाबी गर्ने भन्नेमा हामी कडा नियम पालना गर्छौं।</span><span class="l-en">These models are built from the voices and writing of Nepali speakers. So we keep strict rules on which data we use, how we measure and what we claim.</span></p>
+</section>
+
+<section class="wrap">
+  <div class="grid-2 principles">
+    <div class="card">
+      <h2><span class="l-ne">१. अनुमति पहिले</span><span class="l-en">1. Permission first</span></h2>
+      <p><span class="l-ne">हरेक dataset को licence र अनुमति जाँचेर दर्ता गरिन्छ। प्रमाणित नभएको data अलग राखिन्छ र तालिममा जाँदैन। इन्टरनेटमा सार्वजनिक हुनु मात्र प्रयोग गर्ने अनुमति होइन; हामी YouTube वा समाचार साइटबाट थोकमा सामग्री तान्दैनौं।</span><span class="l-en">Every dataset's licence and permission are checked and recorded. Unverified data is quarantined and never reaches training. Being public on the internet is not permission; we do not bulk-download from YouTube or news sites.</span></p>
+    </div>
+    <div class="card">
+      <h2><span class="l-ne">२. आवाजको सम्मान</span><span class="l-en">2. Respect for voices</span></h2>
+      <p><span class="l-ne">कुनै पनि चिनिने व्यक्तिको आवाज उसको स्पष्ट अनुमतिबिना नक्कल गरिँदैन। Gitambi को आफ्नै आवाज लिखित अनुमतिसहित रेकर्ड गरिएको आवाजबाट मात्र बन्नेछ।</span><span class="l-en">We never imitate an identifiable person's voice without their explicit permission. Gitambi's own voice will come only from recordings made with written consent.</span></p>
+    </div>
+    <div class="card">
+      <h2><span class="l-ne">३. तपाईंको सामग्री तपाईंकै</span><span class="l-en">3. Your content stays yours</span></h2>
+      <p><span class="l-ne">Demo र API मा पठाइएको audio, तस्बिर र पाठ जवाफ दिएपछि मेटिन्छ, र कुनै model को तालिममा प्रयोग हुँदैन।</span><span class="l-en">Audio, images and text sent to the demo or the API are deleted after the answer and never used to train any model.</span> <a href="privacy.html"><span class="l-ne">गोपनीयता</span><span class="l-en">Privacy</span></a></p>
+    </div>
+    <div class="card">
+      <h2><span class="l-ne">४. नापिएको मात्र भन्ने</span><span class="l-en">4. Say only what was measured</span></h2>
+      <p><span class="l-ne">Website, model card वा API मा देखिने हरेक संख्या यहीँ चलाइएको नापजोखबाट आउँछ र त्यसको रिपोर्ट राखिन्छ। ननापिएको कुरा "नापिएको छैन" भनिन्छ।</span><span class="l-en">Every number on the website, model cards or API comes from a measurement run here, and its report is kept. Anything unmeasured is called "not measured".</span> <a href="research.html"><span class="l-ne">नतिजा</span><span class="l-en">Results</span></a></p>
+    </div>
+    <div class="card">
+      <h2><span class="l-ne">५. स्रोत खुलस्त</span><span class="l-en">5. Open about origins</span></h2>
+      <p><span class="l-ne">हाम्रा model अरूले बनाएका खुला model माथि नेपाली data मा थप तालिम हुन्। हरेक model मा त्यसको आधार र licence लेखिन्छ, र Gitambi ले तालिम नदिएको model मा त्यो स्पष्ट भनिन्छ।</span><span class="l-en">Our models are open models made by others, further trained on Nepali data. Every model names its base and licence, and a model Gitambi has not trained says so.</span> <a href="credits.html"><span class="l-ne">श्रेय</span><span class="l-en">Credits</span></a></p>
+    </div>
+    <div class="card">
+      <h2><span class="l-ne">६. मानिसको जाँच</span><span class="l-en">6. People stay in the loop</span></h2>
+      <p><span class="l-ne">Model ले गल्ती गर्छ। transcript, पढाइ र उत्तर खेस्रा हुन्; महत्त्वपूर्ण निर्णय अघि मानिसले जाँच्नुपर्छ। स्वास्थ्य, कानुन वा पैसाबारे सल्लाहका लागि यी model होइनन्।</span><span class="l-en">Models make mistakes. Transcripts, readings and answers are drafts; a person should check them before anything important. These models are not for medical, legal or financial advice.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap split-even">
+  <div>
+    <h2><span class="l-ne">गर्न नमिल्ने प्रयोग</span><span class="l-en">Uses we do not allow</span></h2>
+    <ul class="plain">
+      <li><span class="l-ne">कसैको आवाज वा पहिचानको नक्कल गरेर ठगी वा भ्रम फैलाउने।</span><span class="l-en">Imitating someone's voice or identity to deceive or defraud.</span></li>
+      <li><span class="l-ne">अनुमतिबिना मानिसको कुराकानी रेकर्ड गरेर निगरानी गर्ने।</span><span class="l-en">Surveillance through recordings made without people's consent.</span></li>
+      <li><span class="l-ne">कानुनविपरीत वा कसैलाई हानि पुर्‍याउने काम।</span><span class="l-en">Anything unlawful or meant to harm people.</span></li>
+    </ul>
+    <p><a href="terms.html"><span class="l-ne">प्रयोगका सर्त</span><span class="l-en">Terms of use</span></a></p>
+  </div>
+  <div>
+    <h2><span class="l-ne">समस्या देखाउनुहोस्</span><span class="l-en">Report a problem</span></h2>
+    <p class="muted"><span class="l-ne">गलत, हानिकारक वा पक्षपाती नतिजा, वा तपाईंको सामग्री अनुमतिबिना प्रयोग भएको शंका भए हामीलाई भन्नुहोस्।</span><span class="l-en">If you see a wrong, harmful or biased result, or think your content was used without permission, tell us.</span></p>
+    <a class="btn" href="contact.html"><span class="l-ne">सम्पर्क</span><span class="l-en">Contact</span></a>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="./" aria-label="Gitambi AI">
+        <img class="mark-light" src="assets/mark-light.svg" alt="" width="32" height="27"><img class="mark-dark" src="assets/mark-dark.svg" alt="" width="32" height="27">
+        <span class="word"><b>Gitambi</b> AI</span>
+      </a>
+      <p><span class="l-ne">नेपाली भाषाका लागि बोली, आवाज, अक्षर र भाषाका AI model।</span><span class="l-en">Speech, voice, reading and language models for Nepali.</span></p>
+      <p><a class="contact" hidden></a></p>
+    </div>
+    <nav aria-label="Models"><h2><span class="l-ne">Model हरू</span><span class="l-en">Models</span></h2><ul>
+        <li><a href="shruti.html">Shruti · <span class="l-ne">बोली → पाठ</span><span class="l-en">Speech → text</span></a></li>
+        <li><a href="swar.html">Swar · <span class="l-ne">पाठ → आवाज</span><span class="l-en">Text → speech</span></a></li>
+        <li><a href="akshar.html">Akshar · <span class="l-ne">तस्बिर → पाठ</span><span class="l-en">Image → text</span></a></li>
+        <li><a href="bodh.html">Bodh · <span class="l-ne">नेपाली कुराकानी</span><span class="l-en">Nepali chat</span></a></li>
+      </ul></nav>
+    <nav aria-label="Developers"><h2><span class="l-ne">Developer</span><span class="l-en">Developers</span></h2><ul>
+        <li><a href="api.html">API</a></li>
+        <li><a href="./#try"><span class="l-ne">Demo</span><span class="l-en">Demo</span></a></li>
+        <li><a href="research.html"><span class="l-ne">नतिजा र विधि</span><span class="l-en">Results and methods</span></a></li>
+      </ul></nav>
+    <nav aria-label="Company"><h2><span class="l-ne">संस्था</span><span class="l-en">Company</span></h2><ul>
+        <li><a href="about.html"><span class="l-ne">हाम्रो बारे</span><span class="l-en">About</span></a></li>
+        <li><a href="responsible-ai.html"><span class="l-ne">जिम्मेवार AI</span><span class="l-en">Responsible AI</span></a></li>
+        <li><a href="roadmap.html"><span class="l-ne">योजना</span><span class="l-en">Roadmap</span></a></li>
+        <li><a href="changelog.html"><span class="l-ne">परिवर्तन सूची</span><span class="l-en">Changelog</span></a></li>
+        <li><a href="contact.html"><span class="l-ne">सम्पर्क</span><span class="l-en">Contact</span></a></li>
+      </ul></nav>
+    <nav aria-label="Legal"><h2><span class="l-ne">कानुनी</span><span class="l-en">Legal</span></h2><ul>
+        <li><a href="privacy.html"><span class="l-ne">गोपनीयता</span><span class="l-en">Privacy</span></a></li>
+        <li><a href="terms.html"><span class="l-ne">प्रयोगका सर्त</span><span class="l-en">Terms of use</span></a></li>
+        <li><a href="credits.html"><span class="l-ne">श्रेय र licence</span><span class="l-en">Credits and licences</span></a></li>
+      </ul></nav>
+  </div>
+  <div class="wrap foot-base">
+    <span>© <span id="year">2026</span> Gitambi AI Labs</span>
+    <span><span class="l-ne">हरेक संख्या वास्तविक नापजोखबाट।</span><span class="l-en">Every number comes from a measured run.</span></span>
+  </div>
+</footer>
+<script src="config.js"></script>
+<script src="common.js"></script>
+</body>
+</html>

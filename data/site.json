@@ -1,0 +1,456 @@
+{
+  "generated_at": "2026-12-14T01:54:36+00:00",
+  "gitambi_version": "0.1.0.dev0",
+  "families": [
+    {
+      "id": "shruti",
+      "name": "Gitambi Shruti",
+      "name_ne": "गीताम्बी श्रुति",
+      "task": "Speech recognition (speech to text)",
+      "meaning": "श्रुति: that which is heard"
+    },
+    {
+      "id": "swar",
+      "name": "Gitambi Swar",
+      "name_ne": "गीताम्बी स्वर",
+      "task": "Speech synthesis (text to speech)",
+      "meaning": "स्वर: voice"
+    },
+    {
+      "id": "akshar",
+      "name": "Gitambi Akshar",
+      "name_ne": "गीताम्बी अक्षर",
+      "task": "OCR (image to text)",
+      "meaning": "अक्षर: letter"
+    },
+    {
+      "id": "bodh",
+      "name": "Gitambi Bodh",
+      "name_ne": "गीताम्बी बोध",
+      "task": "Language model (chat, understanding)",
+      "meaning": "बोध: understanding"
+    }
+  ],
+  "models": [
+    {
+      "id": "gitambi-shruti-turbo-0.2",
+      "family": "shruti",
+      "name": "Gitambi Shruti Turbo 0.2",
+      "version": "0.2",
+      "kind": "LoRA fine-tune of a pretrained Whisper checkpoint (merged weights)",
+      "untouched_base": false,
+      "base_model": "openai/whisper-large-v3-turbo",
+      "license_note": "Derived from the base model and the training data; both licences apply.",
+      "created_at": "2026-12-13",
+      "in_use": false,
+      "results": [
+        {
+          "kind": "speech",
+          "dataset": "openslr-54",
+          "clips": 3900,
+          "wer": 0.4094,
+          "cer": 0.1101,
+          "rtf": 0.2438,
+          "measured_at": "2026-12-13",
+          "report": "asr-eval-20261213T233104Z-gitambi-shruti-turbo-0.2.json"
+        },
+        {
+          "kind": "speech",
+          "dataset": "fleurs-ne",
+          "clips": 724,
+          "wer": 0.4362,
+          "cer": 0.1386,
+          "rtf": 0.1372,
+          "measured_at": "2026-12-13",
+          "report": "asr-eval-20261213T223320Z-gitambi-shruti-turbo-0.2.json"
+        }
+      ]
+    },
+    {
+      "id": "gitambi-akshar-small-0.3",
+      "family": "akshar",
+      "name": "Gitambi Akshar Small 0.3",
+      "version": "0.3",
+      "kind": "Fine-tune of a pretrained Tesseract LSTM model on rendered Nepali text",
+      "untouched_base": false,
+      "base_model": "tesseract-ocr/tessdata_best nep (LSTM)",
+      "license_note": "Base: Apache-2.0 (tessdata_best). Runs on Tesseract 5, Apache-2.0. Training text: wikipedia-ne (CC-BY-SA-4.0), rendered in SIL OFL fonts. Both licences apply.",
+      "created_at": "2026-12-13",
+      "in_use": true,
+      "results": [
+        {
+          "kind": "ocr",
+          "condition": "clean",
+          "images": 300,
+          "fonts": 3,
+          "cer": 0.0136,
+          "wer": 0.0481,
+          "measured_at": "2026-12-13",
+          "report": "ocr-eval-20261213T120605Z-gitambi-akshar-small-0.3.json"
+        },
+        {
+          "kind": "ocr",
+          "condition": "degraded",
+          "images": 300,
+          "fonts": 3,
+          "cer": 0.0211,
+          "wer": 0.0541,
+          "measured_at": "2026-12-13",
+          "report": "ocr-eval-20261213T120754Z-degraded-gitambi-akshar-small-0.3.json"
+        }
+      ]
+    },
+    {
+      "id": "gitambi-akshar-small-0.2",
+      "family": "akshar",
+      "name": "Gitambi Akshar Small 0.2",
+      "version": "0.2",
+      "kind": "Fine-tune of a pretrained Tesseract LSTM model on rendered Nepali text",
+      "untouched_base": false,
+      "base_model": "tesseract-ocr/tessdata_best nep (LSTM)",
+      "license_note": "Base: Apache-2.0 (tessdata_best). Runs on Tesseract 5, Apache-2.0. Training text: wikipedia-ne (CC-BY-SA-4.0), rendered in SIL OFL fonts. Both licences apply.",
+      "created_at": "2026-12-13",
+      "in_use": false,
+      "results": [
+        {
+          "kind": "ocr",
+          "condition": "clean",
+          "images": 300,
+          "fonts": 3,
+          "cer": 0.0153,
+          "wer": 0.0453,
+          "measured_at": "2026-12-13",
+          "report": "ocr-eval-20261213T114100Z-gitambi-akshar-small-0.2.json"
+        },
+        {
+          "kind": "ocr",
+          "condition": "degraded",
+          "images": 300,
+          "fonts": 3,
+          "cer": 0.0235,
+          "wer": 0.0558,
+          "measured_at": "2026-12-13",
+          "report": "ocr-eval-20261213T114223Z-degraded-gitambi-akshar-small-0.2.json"
+        }
+      ]
+    },
+    {
+      "id": "gitambi-akshar-small-0.1",
+      "family": "akshar",
+      "name": "Gitambi Akshar Small 0.1",
+      "version": "0.1",
+      "kind": "Fine-tune of a pretrained Tesseract LSTM model on rendered Nepali text",
+      "untouched_base": false,
+      "base_model": "tesseract-ocr/tessdata_best nep (LSTM)",
+      "license_note": "Base: Apache-2.0 (tessdata_best). Runs on Tesseract 5, Apache-2.0. Training text: wikipedia-ne (CC-BY-SA-4.0), rendered in SIL OFL fonts. Both licences apply.",
+      "created_at": "2026-12-13",
+      "in_use": false,
+      "results": [
+        {
+          "kind": "ocr",
+          "condition": "clean",
+          "images": 300,
+          "fonts": 3,
+          "cer": 0.0251,
+          "wer": 0.056,
+          "measured_at": "2026-12-13",
+          "report": "ocr-eval-20261213T113300Z-gitambi-akshar-small-0.1.json"
+        },
+        {
+          "kind": "ocr",
+          "condition": "degraded",
+          "images": 300,
+          "fonts": 3,
+          "cer": 0.0319,
+          "wer": 0.0694,
+          "measured_at": "2026-12-13",
+          "report": "ocr-eval-20261213T113352Z-degraded-gitambi-akshar-small-0.1.json"
+        }
+      ]
+    },
+    {
+      "id": "gitambi-swar-multi-0.0",
+      "family": "swar",
+      "name": "Gitambi Swar Multi 0.0",
+      "version": "0.0",
+      "kind": "Unmodified base checkpoint under a Gitambi name; no Gitambi training yet",
+      "untouched_base": true,
+      "base_model": "rhasspy/piper-voices ne_NP-google-medium (VITS, 18 speakers; speaker 0 used)",
+      "license_note": "Voice: OpenSLR 43 (CC BY-SA 4.0), fine-tuned from the hifi_tts_92 base voice per its model card. Runs on piper-tts, which is GPL-3.0-or-later.",
+      "created_at": "2026-12-13",
+      "in_use": false,
+      "results": []
+    },
+    {
+      "id": "gitambi-akshar-small-0.0",
+      "family": "akshar",
+      "name": "Gitambi Akshar Small 0.0",
+      "version": "0.0",
+      "kind": "Unmodified base checkpoint under a Gitambi name; no Gitambi training yet",
+      "untouched_base": true,
+      "base_model": "tesseract-ocr/tessdata_best nep (LSTM)",
+      "license_note": "Apache-2.0 (tessdata_best). Runs on Tesseract 5, Apache-2.0.",
+      "created_at": "2026-12-13",
+      "in_use": false,
+      "results": [
+        {
+          "kind": "ocr",
+          "condition": "clean",
+          "images": 300,
+          "fonts": 3,
+          "cer": 0.0267,
+          "wer": 0.0983,
+          "measured_at": "2026-12-13",
+          "report": "ocr-eval-20261213T113851Z-gitambi-akshar-small-0.0.json"
+        },
+        {
+          "kind": "ocr",
+          "condition": "degraded",
+          "images": 300,
+          "fonts": 3,
+          "cer": 0.0318,
+          "wer": 0.099,
+          "measured_at": "2026-12-13",
+          "report": "ocr-eval-20261213T113950Z-degraded-gitambi-akshar-small-0.0.json"
+        }
+      ]
+    },
+    {
+      "id": "gitambi-shruti-turbo-0.1",
+      "family": "shruti",
+      "name": "Gitambi Shruti Turbo 0.1",
+      "version": "0.1",
+      "kind": "LoRA fine-tune of a pretrained Whisper checkpoint (merged weights)",
+      "untouched_base": false,
+      "base_model": "openai/whisper-large-v3-turbo",
+      "license_note": "Derived from the base model and the training data; both licences apply.",
+      "created_at": "2026-12-12",
+      "in_use": true,
+      "results": [
+        {
+          "kind": "speech",
+          "dataset": "openslr-54",
+          "clips": 3900,
+          "wer": 0.6306,
+          "cer": 0.2527,
+          "rtf": 0.2514,
+          "measured_at": "2026-12-14",
+          "report": "asr-eval-20261214T012919Z-gitambi-shruti-turbo-0.1.json"
+        },
+        {
+          "kind": "speech",
+          "dataset": "all",
+          "clips": 4624,
+          "wer": 0.5128,
+          "cer": 0.1866,
+          "rtf": 0.216,
+          "measured_at": "2026-12-13",
+          "report": "asr-eval-20261213T041231Z-gitambi-shruti-turbo-0.1.json"
+        },
+        {
+          "kind": "speech",
+          "dataset": "fleurs-ne",
+          "clips": 724,
+          "wer": 0.4114,
+          "cer": 0.1312,
+          "rtf": 0.1418,
+          "measured_at": "2026-12-12",
+          "report": "asr-eval-20261212T210930Z-gitambi-shruti-turbo-0.1.json"
+        }
+      ]
+    },
+    {
+      "id": "gitambi-bodh-small-0.0",
+      "family": "bodh",
+      "name": "Gitambi Bodh Small 0.0",
+      "version": "0.0",
+      "kind": "Unmodified base checkpoint under a Gitambi name; no Gitambi training yet",
+      "untouched_base": true,
+      "base_model": "google/gemma-4-E4B-it (4-bit MLX conversion by mlx-community)",
+      "license_note": "Apache-2.0 (Gemma 4 licence, https://ai.google.dev/gemma/docs/gemma_4_license)",
+      "created_at": "2026-12-12",
+      "in_use": true,
+      "results": [
+        {
+          "kind": "chat",
+          "questions": 30,
+          "correct": 22,
+          "tokens_per_s": 22.8,
+          "measured_at": "2026-12-13",
+          "report": "chat-eval-20261213T021332Z-gitambi-bodh-small-0.0.json"
+        }
+      ]
+    },
+    {
+      "id": "gitambi-swar-small-0.0",
+      "family": "swar",
+      "name": "Gitambi Swar Small 0.0",
+      "version": "0.0",
+      "kind": "Unmodified base checkpoint under a Gitambi name; no Gitambi training yet",
+      "untouched_base": true,
+      "base_model": "rhasspy/piper-voices ne_NP-chitwan-medium (VITS)",
+      "license_note": "Voice: CC0 dataset (OHF-Voice voice-datasets); fine-tuned from a CC0 base voice. Runs on piper-tts, which is GPL-3.0-or-later.",
+      "created_at": "2026-12-12",
+      "in_use": true,
+      "results": []
+    },
+    {
+      "id": "gitambi-shruti-tiny-0.1",
+      "family": "shruti",
+      "name": "Gitambi Shruti Tiny 0.1",
+      "version": "0.1",
+      "kind": "LoRA fine-tune of a pretrained Whisper checkpoint (merged weights)",
+      "untouched_base": false,
+      "base_model": "openai/whisper-tiny",
+      "license_note": "Derived from the base model and the training data; both licences apply.",
+      "created_at": "2026-12-12",
+      "in_use": false,
+      "results": [
+        {
+          "kind": "speech",
+          "dataset": "fleurs-ne",
+          "clips": 724,
+          "wer": 0.9022,
+          "cer": 0.4655,
+          "rtf": 0.0303,
+          "measured_at": "2026-12-12",
+          "report": "asr-eval-20261212T121925Z-gitambi-shruti-tiny-0.1.json"
+        }
+      ]
+    }
+  ],
+  "baselines": [
+    {
+      "kind": "speech",
+      "family": "shruti",
+      "model": "hf:openai/whisper-large-v3-turbo",
+      "dataset": "openslr-54",
+      "clips": 3900,
+      "wer": 1.1854,
+      "cer": 0.5059,
+      "measured_at": "2026-12-14",
+      "report": "asr-eval-20261214T002948Z-hf:openai_whisper-large-v3-turbo.json"
+    },
+    {
+      "kind": "speech",
+      "family": "shruti",
+      "model": "hf:openai/whisper-large-v3-turbo",
+      "dataset": "fleurs-ne",
+      "clips": 724,
+      "wer": 0.8928,
+      "cer": 0.2876,
+      "measured_at": "2026-12-12",
+      "report": "asr-eval-20261212T213343Z-hf:openai_whisper-large-v3-turbo.json"
+    },
+    {
+      "kind": "speech",
+      "family": "shruti",
+      "model": "hf:openai/whisper-tiny",
+      "dataset": "fleurs-ne",
+      "clips": 724,
+      "wer": 2.1681,
+      "cer": 1.7044,
+      "measured_at": "2026-12-12",
+      "report": "asr-eval-20261212T121049Z-hf:openai_whisper-tiny.json"
+    },
+    {
+      "kind": "speech",
+      "family": "shruti",
+      "model": "mlx-community/whisper-large-v3-turbo",
+      "dataset": "fleurs-ne",
+      "clips": 724,
+      "wer": 0.9147,
+      "cer": 0.2931,
+      "measured_at": "2026-12-12",
+      "report": "asr-eval-20261212T115235Z-mlx-community_whisper-large-v3-turbo.json"
+    },
+    {
+      "kind": "ocr",
+      "family": "akshar",
+      "model": "paddleocr:devanagari_PP-OCRv5_mobile_rec",
+      "condition": "clean",
+      "images": 300,
+      "fonts": 3,
+      "cer": 0.0602,
+      "wer": 0.224,
+      "measured_at": "2026-12-13",
+      "report": "ocr-eval-20261213T094625Z-paddleocr:devanagari_PP-OCRv5_mobile_rec.json"
+    }
+  ],
+  "datasets": [
+    {
+      "id": "indicvoices-ne",
+      "name": "AI4Bharat IndicVoices — Nepali",
+      "use": "speech",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "homepage": "https://huggingface.co/datasets/ai4bharat/IndicVoices",
+      "attribution": "Javed et al., IndicVoices (2024), arXiv:2403.01926"
+    },
+    {
+      "id": "aya-ne",
+      "name": "Aya Dataset — Nepali rows",
+      "use": "text",
+      "license": "Apache-2.0",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "homepage": "https://huggingface.co/datasets/CohereLabs/aya_dataset",
+      "attribution": "Singh et al., Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning (2024), Cohere Labs"
+    },
+    {
+      "id": "belebele-npi",
+      "name": "Belebele — Nepali (npi_Deva) reading comprehension",
+      "use": "evaluation",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "homepage": "https://huggingface.co/datasets/facebook/belebele",
+      "attribution": "Bandarkar et al., The Belebele Benchmark: a Parallel Reading Comprehension Evaluation Benchmark in 122 Language Variants (2023)"
+    },
+    {
+      "id": "fleurs-ne",
+      "name": "Google FLEURS — Nepali (ne_np)",
+      "use": "speech",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "homepage": "https://huggingface.co/datasets/google/fleurs",
+      "attribution": "Conneau et al., FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech (2022)"
+    },
+    {
+      "id": "wikipedia-ne",
+      "name": "Nepali Wikipedia (wikimedia/wikipedia 20231101.ne)",
+      "use": "text",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://dumps.wikimedia.org/legal.html",
+      "homepage": "https://huggingface.co/datasets/wikimedia/wikipedia",
+      "attribution": "Wikipedia contributors, Nepali Wikipedia (ne.wikipedia.org), dump of 2023-11-01"
+    },
+    {
+      "id": "openslr-54",
+      "name": "OpenSLR 54 — Large Nepali ASR training data set",
+      "use": "speech",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "homepage": "https://www.openslr.org/54/",
+      "attribution": "Kjartansson et al., Crowd-Sourced Speech Corpora for Javanese, Sundanese, Sinhala, Nepali, and Bangladeshi Bengali (SLTU 2018)"
+    }
+  ],
+  "fonts": [
+    "Amita-Regular",
+    "Baloo2",
+    "Eczar",
+    "Halant-Regular",
+    "Hind-Regular",
+    "Kalam-Regular",
+    "Karma-Regular",
+    "Khula-Regular",
+    "Laila-Regular",
+    "Martel-Regular",
+    "Mukta-Regular",
+    "NotoSansDevanagari",
+    "NotoSerifDevanagari",
+    "Palanquin-Regular",
+    "RozhaOne-Regular",
+    "Sarala-Regular",
+    "TiroDevanagariHindi-Regular",
+    "Yantramanav-Regular"
+  ]
+}
