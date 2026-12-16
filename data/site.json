@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:39:00+00:00",
+  "generated_at": "2026-12-16T12:06:45+00:00",
   "gitambi_version": "0.1.0.dev0",
   "families": [
     {
@@ -32,6 +32,37 @@
     }
   ],
   "models": [
+    {
+      "id": "gitambi-bodh-small-0.1",
+      "family": "bodh",
+      "name": "Gitambi Bodh Small 0.1",
+      "version": "0.1",
+      "kind": "LoRA fine-tune of a pretrained chat model (merged weights)",
+      "untouched_base": false,
+      "base_model": "google/gemma-4-E4B-it (4-bit MLX conversion by mlx-community)",
+      "license_note": "Base: Apache-2.0 (Gemma 4 licence, https://ai.google.dev/gemma/docs/gemma_4_license) Training text: aya-ne (Apache-2.0). Both licences apply.",
+      "created_at": "2026-12-16",
+      "in_use": false,
+      "results": [
+        {
+          "kind": "reading",
+          "questions": 900,
+          "correct": 617,
+          "accuracy": 0.6856,
+          "chance": 0.25,
+          "measured_at": "2026-12-16",
+          "report": "reading-eval-20261216T120616Z-gitambi-bodh-small-0.1.json"
+        },
+        {
+          "kind": "chat",
+          "questions": 30,
+          "correct": 16,
+          "tokens_per_s": 24.0,
+          "measured_at": "2026-12-16",
+          "report": "chat-eval-20261216T120643Z-gitambi-bodh-small-0.1.json"
+        }
+      ]
+    },
     {
       "id": "gitambi-shruti-turbo-0.3",
       "family": "shruti",
@@ -233,7 +264,17 @@
       "license_note": "Voice: OpenSLR 43 (CC BY-SA 4.0), fine-tuned from the hifi_tts_92 base voice per its model card. Runs on piper-tts, which is GPL-3.0-or-later.",
       "created_at": "2026-12-13",
       "in_use": false,
-      "results": []
+      "results": [
+        {
+          "kind": "voice",
+          "sentences": 100,
+          "cer": 0.1116,
+          "wer": 0.3785,
+          "recogniser": "gitambi-shruti-turbo-0.3",
+          "measured_at": "2026-12-16",
+          "report": "tts-eval-20261216T114549Z-gitambi-swar-multi-0.0.json"
+        }
+      ]
     },
     {
       "id": "gitambi-akshar-small-0.0",
@@ -336,6 +377,15 @@
       "in_use": true,
       "results": [
         {
+          "kind": "reading",
+          "questions": 900,
+          "correct": 622,
+          "accuracy": 0.6911,
+          "chance": 0.25,
+          "measured_at": "2026-12-16",
+          "report": "reading-eval-20261216T115222Z-gitambi-bodh-small-0.0.json"
+        },
+        {
           "kind": "chat",
           "questions": 30,
           "correct": 22,
@@ -356,7 +406,17 @@
       "license_note": "Voice: CC0 dataset (OHF-Voice voice-datasets); fine-tuned from a CC0 base voice. Runs on piper-tts, which is GPL-3.0-or-later.",
       "created_at": "2026-12-12",
       "in_use": true,
-      "results": []
+      "results": [
+        {
+          "kind": "voice",
+          "sentences": 100,
+          "cer": 0.1826,
+          "wer": 0.5451,
+          "recogniser": "gitambi-shruti-turbo-0.3",
+          "measured_at": "2026-12-16",
+          "report": "tts-eval-20261216T114221Z-gitambi-swar-small-0.0.json"
+        }
+      ]
     },
     {
       "id": "gitambi-shruti-tiny-0.1",
