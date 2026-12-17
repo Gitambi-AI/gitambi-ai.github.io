@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:47:30+00:00",
+  "generated_at": "2026-12-17T12:53:22+00:00",
   "gitambi_version": "0.1.0.dev0",
   "families": [
     {
@@ -32,6 +32,50 @@
     }
   ],
   "models": [
+    {
+      "id": "gitambi-shruti-turbo-0.4",
+      "family": "shruti",
+      "name": "Gitambi Shruti Turbo 0.4",
+      "version": "0.4",
+      "kind": "LoRA fine-tune of a pretrained Whisper checkpoint (merged weights)",
+      "untouched_base": false,
+      "base_model": "openai/whisper-large-v3-turbo",
+      "license_note": "Derived from the base model and the training data; both licences apply.",
+      "created_at": "2026-12-17",
+      "in_use": false,
+      "results": [
+        {
+          "kind": "speech",
+          "dataset": "indicvoices-ne",
+          "clips": 3897,
+          "wer": 0.4518,
+          "cer": 0.1854,
+          "rtf": 0.4297,
+          "measured_at": "2026-12-17",
+          "report": "asr-eval-20261217T125247Z-gitambi-shruti-turbo-0.4.json"
+        },
+        {
+          "kind": "speech",
+          "dataset": "openslr-54",
+          "clips": 3900,
+          "wer": 0.3771,
+          "cer": 0.101,
+          "rtf": 0.283,
+          "measured_at": "2026-12-17",
+          "report": "asr-eval-20261217T090807Z-gitambi-shruti-turbo-0.4.json"
+        },
+        {
+          "kind": "speech",
+          "dataset": "fleurs-ne",
+          "clips": 724,
+          "wer": 0.3895,
+          "cer": 0.1254,
+          "rtf": 0.1488,
+          "measured_at": "2026-12-17",
+          "report": "asr-eval-20261217T075943Z-gitambi-shruti-turbo-0.4.json"
+        }
+      ]
+    },
     {
       "id": "gitambi-bodh-small-0.1",
       "family": "bodh",
