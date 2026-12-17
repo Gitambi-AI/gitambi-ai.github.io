@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:53:22+00:00",
+  "generated_at": "2026-12-17T12:59:28+00:00",
   "gitambi_version": "0.1.0.dev0",
   "families": [
     {
@@ -32,6 +32,53 @@
     }
   ],
   "models": [
+    {
+      "id": "gitambi-bodh-small-0.2",
+      "family": "bodh",
+      "name": "Gitambi Bodh Small 0.2",
+      "version": "0.2",
+      "kind": "LoRA fine-tune of a pretrained chat model (merged weights)",
+      "untouched_base": false,
+      "base_model": "google/gemma-4-E4B-it (4-bit MLX conversion by mlx-community)",
+      "license_note": "Base: Apache-2.0 (Gemma 4 licence, https://ai.google.dev/gemma/docs/gemma_4_license) Training text: aya-ne (Apache-2.0). Both licences apply.",
+      "created_at": "2026-12-17",
+      "in_use": false,
+      "results": []
+    },
+    {
+      "id": "gitambi-akshar-small-0.4",
+      "family": "akshar",
+      "name": "Gitambi Akshar Small 0.4",
+      "version": "0.4",
+      "kind": "Fine-tune of a pretrained Tesseract LSTM model on rendered Nepali text",
+      "untouched_base": false,
+      "base_model": "tesseract-ocr/tessdata_best nep (LSTM)",
+      "license_note": "Base: Apache-2.0 (tessdata_best). Runs on Tesseract 5, Apache-2.0. Training text: wikipedia-ne (CC-BY-SA-4.0), rendered in SIL OFL fonts. Both licences apply.",
+      "created_at": "2026-12-17",
+      "in_use": true,
+      "results": [
+        {
+          "kind": "ocr",
+          "condition": "clean",
+          "images": 300,
+          "fonts": 3,
+          "cer": 0.0153,
+          "wer": 0.0517,
+          "measured_at": "2026-12-17",
+          "report": "ocr-eval-20261217T125655Z-gitambi-akshar-small-0.4.json"
+        },
+        {
+          "kind": "ocr",
+          "condition": "degraded",
+          "images": 300,
+          "fonts": 3,
+          "cer": 0.023,
+          "wer": 0.0597,
+          "measured_at": "2026-12-17",
+          "report": "ocr-eval-20261217T125548Z-degraded-gitambi-akshar-small-0.4.json"
+        }
+      ]
+    },
     {
       "id": "gitambi-shruti-turbo-0.4",
       "family": "shruti",
@@ -205,7 +252,7 @@
       "base_model": "tesseract-ocr/tessdata_best nep (LSTM)",
       "license_note": "Base: Apache-2.0 (tessdata_best). Runs on Tesseract 5, Apache-2.0. Training text: wikipedia-ne (CC-BY-SA-4.0), rendered in SIL OFL fonts. Both licences apply.",
       "created_at": "2026-12-13",
-      "in_use": true,
+      "in_use": false,
       "results": [
         {
           "kind": "ocr",
