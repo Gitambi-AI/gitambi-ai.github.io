@@ -193,14 +193,16 @@
     $("chat-input").value = "";
     conversation.push({ role: "user", content: text });
     bubble("user", text);
-    var node = bubble("bot", "…"), reply = "", failed = null;
+    var node = bubble("bot", "…"), reply = "", failed = null, sources = [];
     function handle(line) {
       if (!line.trim()) return;
       var event;
       try { event = JSON.parse(line); } catch (err) { failed = "bad response"; return; }
       if (event.delta) { reply += event.delta; node.textContent = reply; }
       if (event.error) failed = event.error;
-      if (event.done) $("chat-meta").textContent = event.model + (event.tokens_per_s ? " · " + event.tokens_per_s + " tokens/s" : "");
+      if (event.sources) sources = event.sources;
+      if (event.done) $("chat-meta").textContent = event.model + (event.tokens_per_s ? " · " + event.tokens_per_s + " tokens/s" : "") +
+        (sources.length ? " · Wikipedia (CC BY-SA 4.0): " + sources.map(function (s) { return s.title; }).join(", ") : "");
       $("chat-log").scrollTop = $("chat-log").scrollHeight;
     }
     function finish(message) {
