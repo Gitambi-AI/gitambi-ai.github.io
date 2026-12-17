@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:58:10+00:00",
+  "generated_at": "2026-12-17T15:01:20+00:00",
   "gitambi_version": "0.1.0.dev0",
   "families": [
     {
@@ -69,10 +69,10 @@
         {
           "kind": "chat",
           "questions": 30,
-          "correct": 13,
-          "tokens_per_s": 24.8,
+          "correct": 12,
+          "tokens_per_s": 16.4,
           "measured_at": "2026-12-17",
-          "report": "chat-eval-20261217T142420Z-gitambi-bodh-small-0.2.json"
+          "report": "chat-eval-20261217T145906Z-gitambi-bodh-small-0.2.json"
         }
       ]
     },
