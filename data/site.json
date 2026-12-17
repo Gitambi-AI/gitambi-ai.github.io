@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:59:28+00:00",
+  "generated_at": "2026-12-17T13:07:03+00:00",
   "gitambi_version": "0.1.0.dev0",
   "families": [
     {
@@ -43,7 +43,25 @@
       "license_note": "Base: Apache-2.0 (Gemma 4 licence, https://ai.google.dev/gemma/docs/gemma_4_license) Training text: aya-ne (Apache-2.0). Both licences apply.",
       "created_at": "2026-12-17",
       "in_use": false,
-      "results": []
+      "results": [
+        {
+          "kind": "reading",
+          "questions": 900,
+          "correct": 623,
+          "accuracy": 0.6922,
+          "chance": 0.25,
+          "measured_at": "2026-12-17",
+          "report": "reading-eval-20261217T130516Z-gitambi-bodh-small-0.2.json"
+        },
+        {
+          "kind": "chat",
+          "questions": 30,
+          "correct": 23,
+          "tokens_per_s": 18.5,
+          "measured_at": "2026-12-17",
+          "report": "chat-eval-20261217T130701Z-gitambi-bodh-small-0.2.json"
+        }
+      ]
     },
     {
       "id": "gitambi-akshar-small-0.4",
