@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:06:45+00:00",
+  "generated_at": "2026-12-17T03:47:30+00:00",
   "gitambi_version": "0.1.0.dev0",
   "families": [
     {
@@ -263,7 +263,7 @@
       "base_model": "rhasspy/piper-voices ne_NP-google-medium (VITS, 18 speakers; speaker 0 used)",
       "license_note": "Voice: OpenSLR 43 (CC BY-SA 4.0), fine-tuned from the hifi_tts_92 base voice per its model card. Runs on piper-tts, which is GPL-3.0-or-later.",
       "created_at": "2026-12-13",
-      "in_use": false,
+      "in_use": true,
       "results": [
         {
           "kind": "voice",
@@ -405,7 +405,7 @@
       "base_model": "rhasspy/piper-voices ne_NP-chitwan-medium (VITS)",
       "license_note": "Voice: CC0 dataset (OHF-Voice voice-datasets); fine-tuned from a CC0 base voice. Runs on piper-tts, which is GPL-3.0-or-later.",
       "created_at": "2026-12-12",
-      "in_use": true,
+      "in_use": false,
       "results": [
         {
           "kind": "voice",
