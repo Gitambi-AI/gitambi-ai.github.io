@@ -89,7 +89,14 @@
   -H "Authorization: Bearer gtm_..." \
   -F file=@nepali.wav</code></pre>
 <pre class="code"><code>{"text": "नेपालको राजधानी काठमाडौं हो", "model": "gitambi-shruti-…", "language": "ne",
- "duration_s": 3.1, "processing_s": 0.84, "model_load_s": 0.0}</code></pre>
+ "duration_s": 3.1, "processing_s": 0.84, "model_load_s": 0.0,
+ "segments": [{"start": 0.0, "end": 3.1, "text": "नेपालको राजधानी काठमाडौं हो"}]}</code></pre>
+<p><span class="l-ne">उपशीर्षक वा सादा पाठका लागि <code>-F response_format=srt</code> (वा <code>vtt</code>, <code>text</code>) थप्नुहोस्। समय खण्डको हो, शब्द-शब्दको होइन।</span><span class="l-en">Add <code>-F response_format=srt</code> (or <code>vtt</code>, <code>text</code>) for subtitles or plain text. Times are per segment, not per word.</span></p>
+<p><code>POST /v1/transcriptions</code> · <span class="l-ne">लामो रेकर्डिङ (फोन कल, बैठक), बढीमा ३ घण्टा र 500 MB। लाममा राखिन्छ; <code>GET /v1/transcriptions/{id}</code> ले अवस्था र नतिजा दिन्छ (<code>?response_format=srt</code> पनि)। अडियो लेखिसकेपछि मेटिन्छ, र तालिममा कहिल्यै प्रयोग हुँदैन; <code>DELETE</code> ले नतिजा पनि मेटाउँछ। <code>-F redact=true</code> ले छ वा बढी अङ्कका नम्बर (खाता, फोन) सुरक्षित गर्नुअघि नै छोप्छ; शब्दमा लेखिएका अङ्क छोपिँदैनन्।</span><span class="l-en">long recordings (calls, meetings), up to 3 hours and 500 MB. Queued; <code>GET /v1/transcriptions/{id}</code> returns the status and, when done, the result (also <code>?response_format=srt</code>). The audio is deleted once transcribed and is never used for training; <code>DELETE</code> removes the result too. <code>-F redact=true</code> masks numbers of six or more digits (accounts, phones) before anything is stored; numbers written as words are not caught.</span></p>
+<pre class="code"><code>curl https://API_HOST/v1/transcriptions -H "Authorization: Bearer gtm_..." -F file=@call.mp3
+{"id": "tr_…", "status": "queued", "queue_position": 0, …}
+curl https://API_HOST/v1/transcriptions/tr_… -H "Authorization: Bearer gtm_..."</code></pre>
+<p><span class="l-ne"><code>-F callback_url=https://…</code> दिँदा काम सकिएपछि त्यो ठेगानामा सूचना (<code>{"event", "id", "status"}</code>, नतिजा होइन) पठाइन्छ, <code>X-Gitambi-Signature: sha256=…</code> (HMAC-SHA256) सहित। Server सञ्चालकले अनुमति दिएका host मात्र चल्छन्। सकिएका नतिजा 30 दिनपछि आफैँ मेटिन्छन् (सञ्चालकले बदल्न सक्छन्)।</span><span class="l-en">With <code>-F callback_url=https://…</code> a notice (<code>{"event", "id", "status"}</code>, not the transcript) is POSTed there when the recording is finished, signed in <code>X-Gitambi-Signature: sha256=…</code> (HMAC-SHA256). Only hosts the server operator allowed are accepted. Finished transcripts are deleted after 30 days (the operator can change this).</span></p>
 <p class="fine"><span class="l-ne">उदाहरणका संख्या ढाँचा देखाउन मात्र हुन्, नापिएका होइनन्।</span><span class="l-en">The numbers in examples only show the shape of a response; they are not measurements.</span></p>
 
 <h2 id="voice"><span class="l-ne">पाठ → आवाज</span><span class="l-en">Text to speech</span></h2>
@@ -123,7 +130,8 @@
 <table>
   <thead><tr><th>Status</th><th><span class="l-ne">अर्थ</span><span class="l-en">Meaning</span></th></tr></thead>
   <tbody>
-    <tr><td>401</td><td><span class="l-ne">API key छैन, गलत छ वा रद्द भएको छ।</span><span class="l-en">The API key is missing, wrong or revoked.</span></td></tr>
+    <tr><td>401</td><td><span class="l-ne">API key छैन, गलत छ, रद्द भएको छ वा म्याद सकिएको छ।</span><span class="l-en">The API key is missing, wrong, revoked or expired.</span></td></tr>
+    <tr><td>403</td><td><span class="l-ne">यो key लाई यो काम गर्ने अनुमति छैन (key केही काममा मात्र सीमित छ)।</span><span class="l-en">This key may not call this endpoint (it is limited to some endpoints).</span></td></tr>
     <tr><td>413</td><td><span class="l-ne">file, audio वा पाठ सीमाभन्दा ठूलो।</span><span class="l-en">The file, audio or text is over the limit.</span></td></tr>
     <tr><td>422</td><td><span class="l-ne">अनुरोध पढ्न मिलेन (जस्तै audio नभएको file)।</span><span class="l-en">The request could not be read (for example, a file with no audio).</span></td></tr>
     <tr><td>429</td><td><span class="l-ne">एक मिनेटको सीमा नाघ्यो; <code>Retry-After</code> हेर्नुहोस्।</span><span class="l-en">Over the per-minute limit; see <code>Retry-After</code>.</span></td></tr>
