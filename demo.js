@@ -202,7 +202,7 @@
       if (event.error) failed = event.error;
       if (event.sources) sources = event.sources;
       if (event.done) $("chat-meta").textContent = event.model + (event.tokens_per_s ? " · " + event.tokens_per_s + " tokens/s" : "") +
-        (sources.length ? " · Wikipedia (CC BY-SA 4.0): " + sources.map(function (s) { return s.title; }).join(", ") : "");
+        (sources.length ? " · " + sources.map(function (s) { return s.title + (s.dataset === "news-ne" ? " (news)" : " (Wikipedia, CC BY-SA 4.0)"); }).join(", ") : "");
       $("chat-log").scrollTop = $("chat-log").scrollHeight;
     }
     function finish(message) {
