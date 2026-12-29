@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:16:53+00:00",
+  "generated_at": "2026-12-29T00:39:56+00:00",
   "gitambi_version": "0.1.0.dev0",
   "families": [
     {
@@ -32,6 +32,50 @@
     }
   ],
   "models": [
+    {
+      "id": "gitambi-shruti-turbo-0.7",
+      "family": "shruti",
+      "name": "Gitambi Shruti Turbo 0.7",
+      "version": "0.7",
+      "kind": "LoRA fine-tune of a pretrained Whisper checkpoint (merged weights)",
+      "untouched_base": false,
+      "base_model": "openai/whisper-large-v3-turbo",
+      "license_note": "Derived from the base model and the training data; both licences apply.",
+      "created_at": "2026-12-28",
+      "in_use": true,
+      "results": [
+        {
+          "kind": "speech",
+          "dataset": "indicvoices-ne",
+          "clips": 3897,
+          "wer": 0.324,
+          "cer": 0.1223,
+          "rtf": 0.1685,
+          "measured_at": "2026-12-29",
+          "report": "asr-eval-20261229T003931Z-gitambi-shruti-turbo-0.7.json"
+        },
+        {
+          "kind": "speech",
+          "dataset": "openslr-54",
+          "clips": 3900,
+          "wer": 0.2956,
+          "cer": 0.0761,
+          "rtf": 0.2396,
+          "measured_at": "2026-12-28",
+          "report": "asr-eval-20261228T231310Z-gitambi-shruti-turbo-0.7.json"
+        },
+        {
+          "kind": "speech",
+          "dataset": "fleurs-ne",
+          "clips": 724,
+          "wer": 0.3136,
+          "cer": 0.0998,
+          "rtf": 0.1355,
+          "measured_at": "2026-12-28",
+          "report": "asr-eval-20261228T221621Z-gitambi-shruti-turbo-0.7.json"
+        }
+      ]
+    },
     {
       "id": "gitambi-bodh-small-0.3",
       "family": "bodh",
@@ -73,8 +117,18 @@
       "base_model": "openai/whisper-large-v3-turbo",
       "license_note": "Derived from the base model and the training data; both licences apply.",
       "created_at": "2026-12-20",
-      "in_use": true,
+      "in_use": false,
       "results": [
+        {
+          "kind": "speech",
+          "dataset": "vaani-ne",
+          "clips": 7677,
+          "wer": 0.4259,
+          "cer": 0.1237,
+          "rtf": 0.2485,
+          "measured_at": "2026-12-25",
+          "report": "asr-eval-20261225T044144Z-gitambi-shruti-turbo-0.6.json"
+        },
         {
           "kind": "speech",
           "dataset": "indicvoices-ne",
